@@ -17,7 +17,7 @@
 이 PC에서 프로그램을 실행할 수 있는 AI 에이전트에게 아래 문장을 보내세요. 채팅만 가능한 AI를 쓴다면 아래의 ‘직접 설치’를 따라 주세요.
 
 ```
-https://raw.githubusercontent.com/seokhyun-mcyk/HaneulKeyboard-Windows/main/INSTALL_FOR_ASIDE.md 를 읽고 그대로 따라서 이 컴퓨터에 하늘키보드를 설치해줘.
+https://raw.githubusercontent.com/seokhyun-mcyk/HaneulKeyboard-Windows/main/INSTALL_FOR_AI_AGENTS.md 를 읽고 그대로 따라서 이 컴퓨터에 하늘키보드를 설치해줘.
 ```
 
 중간에 "이 앱이 디바이스를 변경할 수 있도록 허용하시겠어요?" 창이 뜨면 [예]를 눌러 주세요.
