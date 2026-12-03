@@ -1,6 +1,10 @@
 # 하늘키보드 (두벌식) Windows판
 
-한글 모드 그대로 영어까지 치는 한글 입력기예요. 맥용 [하늘키보드](https://github.com/Hyunjin-Cho/HaneulKeyboard)(Hyunjin-Cho, Apache-2.0)를 Windows 입력기(TSF)로 옮겼어요.
+한글 모드 그대로 영어까지 치는 한글 입력기예요.
+
+> **원작: [하늘키보드(macOS)](https://github.com/Hyunjin-Cho/HaneulKeyboard) · © 2026 Hyunjin Cho**
+>
+> **Windows 이식·배포: HOLESTORE** · 원작의 입력 엔진을 C++로 옮겨 Windows 입력기(TSF)로 만든 비공식 이식판이에요.
 
 | 이렇게 치면 | 이렇게 돼요 |
 |---|---|
@@ -34,4 +38,4 @@ https://raw.githubusercontent.com/seokhyun-mcyk/HaneulKeyboard-Windows/main/INST
 - 엔진은 원작 Swift 코드를 C++로 1:1 옮겼고, 원작 테스트 188,051개를 모두 통과해요.
 
 ## 라이선스
-Apache-2.0. 원작: Hyunjin-Cho/HaneulKeyboard. Windows 이식: HOLESTORE. `LICENSE`, `NOTICE`, `ACKNOWLEDGEMENTS.md` 참고.
+원작 앱 코드에는 [Apache License 2.0](LICENSE)이 적용돼요. 원작자의 [저작권 고지](NOTICE)와 [이전 MIT 배포분 고지](LICENSES/HaneulKeyboard-MIT-legacy.txt)를 보존해요. 함께 배포하는 사전 데이터에는 각 자료의 라이선스가 적용돼요. 출처와 조건은 [감사의 글](ACKNOWLEDGEMENTS.md)에서 확인할 수 있어요.
