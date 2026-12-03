@@ -13,8 +13,8 @@
 
 ## 설치
 
-### Aside 에게 맡기기
-Aside 에게 이렇게 보내세요.
+### AI 에이전트에게 설치 맡기기
+이 PC에서 프로그램을 실행할 수 있는 AI 에이전트에게 아래 문장을 보내세요. 채팅만 가능한 AI를 쓴다면 아래의 ‘직접 설치’를 따라 주세요.
 
 ```
 https://raw.githubusercontent.com/seokhyun-mcyk/HaneulKeyboard-Windows/main/INSTALL_FOR_ASIDE.md 를 읽고 그대로 따라서 이 컴퓨터에 하늘키보드를 설치해줘.
